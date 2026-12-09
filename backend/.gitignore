@@ -11,6 +11,7 @@ backups/*
 !backups/.gitkeep
 *.log
 *.sql
+!migrations/*.sql
 *.dump
 scripts_history/
 

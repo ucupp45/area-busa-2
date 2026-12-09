@@ -36,6 +36,7 @@ backend/uploads/temp/*
 backend/backups/*
 !backend/backups/.gitkeep
 *.sql
+!backend/migrations/*.sql
 *.dump
 
 # Legacy / Scratch Developer Scripts
